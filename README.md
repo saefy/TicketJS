@@ -56,6 +56,14 @@ installs), run the wizard `thermalik-bridge setup`.
 
 No API key goes in the page: printing is local.
 
+With a bundler: `npm install @saefy/ticketjs` ([npm](https://www.npmjs.com/package/@saefy/ticketjs)).
+
+## Example
+
+[React POS starter](https://github.com/saefy/ticketjs-react-pos-starter): a small point of sale in React and
+TypeScript that prints receipts. It includes a mock Bridge, so you can try it
+without a printer.
+
 ## Update
 
 ```bash
