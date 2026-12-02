@@ -60,7 +60,7 @@ With a bundler: `npm install @saefy/ticketjs` ([npm](https://www.npmjs.com/packa
 
 ## Example
 
-[React POS starter](examples/react-pos-starter): a small point of sale in React and
+[React POS starter](https://github.com/saefy/ticketjs-react-pos-starter): a small point of sale in React and
 TypeScript that prints receipts. It includes a mock Bridge, so you can try it
 without a printer.
 
