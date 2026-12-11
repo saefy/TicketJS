@@ -1,6 +1,9 @@
 # TicketJS
 
-Print thermal receipts (ESC/POS, 58 and 80 mm) straight from a web page.
+Print thermal receipts (ESC/POS, 58 and 80 mm) straight from a web page: send
+HTML, with no print dialog. A QZ Tray alternative with no Java and no signing
+certificates; the JavaScript SDK is [`@saefy/ticketjs`](https://www.npmjs.com/package/@saefy/ticketjs)
+on npm.
 
 Your page sends HTML to the **TicketJS Bridge**, a small service running on the
 computer next to the printer. The Bridge renders the ticket and prints it over
